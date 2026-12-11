@@ -1,34 +1,42 @@
-# [PACKAGE_NAME] 
+# ACTIVITY LOG MANAGER 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/activity-log-manager)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+A graphical user interface which lets you easily control what gets logged by Zeitgeist
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://launchpad.net/activity-log-manager       |   
+| License(s)        | LGPL-2.0-or-later       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 83.9 KB       |   
+| Installed Sise    | 275.5 KB       |   
+| Last Buid         | 2026-08-23 00:46 UTC       |    
+| Last Updated      | 2026-08-23 00:48 UTC       |   
+| Signature Date    | 2026-08-23 00:47 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main               | Make     | Optional | Check | Required |
+|--------------------|----------|----------|-------|----------|
+| cairo              | intltool | None     | None  | None     |
+| gdk-pixbuf2        | vala     |          |       |          |
+| glib2              |          |          |       |          |
+| glibc              |          |          |       |          |
+| gtk3               |          |          |       |          |
+| hicolor-icon-theme |          |          |       |          |
+| libgee             |          |          |       |          |
+| pango              |          |          |       |          |
+| zeitgeist          |          |          |       |          |
 
 
 
